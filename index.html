@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>Task Manager</h1>
+      <button id="themeToggle">🌙 Dark Mode</button>
+    </header>
+
+    <form id="taskForm">
+
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter task..."
+        required
+      >
+
+      <select id="categorySelect">
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+        <option value="School">School</option>
+      </select>
+
+      <select id="prioritySelect">
+        <option value="Low">Low Priority</option>
+        <option value="Medium">Medium Priority</option>
+        <option value="High">High Priority</option>
+      </select>
+
+      <input
+        type="number"
+        id="minutesInput"
+        placeholder="Minutes"
+        min="0"
+      >
+
+      <button type="submit">Add Task</button>
+
+    </form>
+
+    <div class="controls">
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search task..."
+      >
+
+      <select id="filterCategory">
+        <option value="All">All Categories</option>
+      </select>
+
+      <button id="exportBtn">Export JSON</button>
+
+    </div>
+
+    <div class="counter">
+      <span>Total: <strong id="totalCount">0</strong></span>
+      <span>Completed: <strong id="completedCount">0</strong></span>
+      <span>Pending: <strong id="pendingCount">0</strong></span>
+    </div>
+
+    <div id="loading" class="hidden">Loading...</div>
+
+    <ul id="taskList"></ul>
+
+    <div id="notification"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

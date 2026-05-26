@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f5f5f5;
+  color: #222;
+  transition: 0.3s;
+}
+
+body.dark {
+  background: #1f1f1f;
+  color: white;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+form,
+.controls {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+input,
+select,
+button {
+  padding: 10px;
+}
+
+button {
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.task {
+  background: white;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+body.dark .task {
+  background: #333;
+}
+
+.completed .task-text {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.category {
+  padding: 5px 10px;
+  border-radius: 20px;
+  color: white;
+  font-size: 12px;
+}
+
+.Work {
+  background: #007bff;
+}
+
+.Personal {
+  background: #28a745;
+}
+
+.School {
+  background: #ff9800;
+}
+
+.priority-High {
+  border-left: 6px solid red;
+}
+
+.priority-Medium {
+  border-left: 6px solid orange;
+}
+
+.priority-Low {
+  border-left: 6px solid green;
+}
+
+.actions button {
+  margin-left: 5px;
+}
+
+#notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+
+  background: black;
+  color: white;
+
+  padding: 10px 15px;
+  border-radius: 5px;
+
+  display: none;
+}
+
+.hidden {
+  display: none;
+}
